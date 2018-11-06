@@ -4,7 +4,7 @@
 * [Manage personas](Manage-personas)
 * [Sign in as a persona](Sign-in-as-a-persona)
 
-### Using the Schizo API
+### Use the Schizo API
 Retrieve the persona data context
 * [from an OSGi module](Retrieve-the-persona-data-context-from-an-OSGi-module)
 * [via REST](Retrieve-the-persona-data-context-via-REST)
