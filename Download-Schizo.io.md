@@ -1,0 +1,1 @@
+You can download Schizo.io for free from the [Liferay Marketplace](https://web.liferay.com/marketplace/-/mp/application/116177851). You do need a Liferay.com account before you can download any plugins from the Marketplace.
