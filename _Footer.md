@@ -1,0 +1,1 @@
+Convinced? [Download Schizo.io now!](https://web.liferay.com/marketplace/-/mp/application/116177851)
