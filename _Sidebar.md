@@ -5,9 +5,10 @@
 * [Sign in as a persona](Sign-in-as-a-persona)
 
 ### Using the Schizo API
-* [Retrieve the persona data context from an OSGi module](Retrieve-the-persona-data-context-from-an-OSGi-module)
-* [Retrieve the persona data context via REST](Retrieve-the-persona-data-context-via-REST)
-* [Retrieve the persona data context from a theme or journal template](Retrieve-the-persona-data-context-from-a-theme-or-journal-template)
+Retrieve the persona data context
+* [from an OSGi module](Retrieve-the-persona-data-context-from-an-OSGi-module)
+* [via REST](Retrieve-the-persona-data-context-via-REST)
+* [from a theme or journal template](Retrieve-the-persona-data-context-from-a-theme-or-journal-template)
 
 ### Advanced topics
 * [Customize the Persona Sign In portlet](Customize-the-Persona-Sign-In-portlet)
